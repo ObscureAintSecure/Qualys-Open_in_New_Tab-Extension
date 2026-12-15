@@ -22,4 +22,4 @@ For example: the new tab stayed on the dashboard, opened the wrong view, or the 
 - Extension version (from `chrome://extensions`):
 - Browser and version:
 
-Don't paste real hostnames, IPs, asset names, tags, usernames or company names. Replace them with made-up values, and blur screenshots.
+Don't paste real hostnames, IPs, asset names, tags, usernames or company names. Replace them with made-up values, and blur screenshots. For a security problem, don't open an issue; use "Security problem" on the new issue page.
