@@ -36,7 +36,8 @@ def shield(u):
 def glyph(d, u):
     """Open-in-new-tab glyph on the 128-unit grid, centred on the shield's face."""
     w = 11 * u                         # stroke width
-    x0, y0, x1, y1 = 34, 36, 82, 84    # the box
+    dx = 6                             # nudge right so the box sits centred on the shield
+    x0, y0, x1, y1 = 34 + dx, 36, 82 + dx, 84    # the box
     gap = 22                           # open stretch at the top-right corner
     box = [(x0 + gap + 4, y0), (x0, y0), (x0, y1), (x1, y1), (x1, y0 + gap + 4)]
     d.line([(x * u, y * u) for x, y in box], fill=WHITE, width=int(w), joint='curve')
@@ -45,8 +46,8 @@ def glyph(d, u):
     for x, y in [box[0], box[-1]]:                # round the open ends
         d.ellipse([x * u - w / 2, y * u - w / 2, x * u + w / 2, y * u + w / 2], fill=WHITE)
     # Arrow from inside the box out past the open corner
-    tip = (96, 22)
-    d.line([(58 * u, 60 * u), ((tip[0] - 10) * u, (tip[1] + 10) * u)], fill=WHITE, width=int(w))
+    tip = (96 + dx, 22)
+    d.line([((58 + dx) * u, 60 * u), ((tip[0] - 10) * u, (tip[1] + 10) * u)], fill=WHITE, width=int(w))
     head = 30
     d.polygon([(tip[0] * u, tip[1] * u), ((tip[0] - head) * u, tip[1] * u), (tip[0] * u, (tip[1] + head) * u)], fill=WHITE)
 
