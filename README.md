@@ -50,6 +50,10 @@ Runs on the Qualys platform domains: `qualysguard.qualys.com`, `qualysguard.qual
 
 `./package.ps1` builds `..\qualys-new-tab-dist\open-in-new-tab-for-qualys-v<version>.zip` with only the runtime files, ready for the Chrome Web Store. Bump `version` in `manifest.json` before each store upload.
 
+## Support
+
+Report bugs or request features at https://github.com/ObscureAintSecure/Qualys-Open_in_New_Tab-Extension/issues. Issues are public, so leave out hostnames, asset names, tags, and other tenant data, and blur screenshots.
+
 ## Privacy
 
 No data collection. See [PRIVACY.md](PRIVACY.md).
