@@ -35,7 +35,7 @@ Tested on VMDR dashboards. Other Qualys modules may work if their links behave t
 
 Not affiliated with, endorsed by, or sponsored by Qualys, Inc. Qualys is a trademark of Qualys, Inc.
 
-Source code: https://github.com/ObscureAintSecure/Qualys-Open_in_New_Tab
+Source code: https://github.com/ObscureAintSecure/Qualys-Open_in_New_Tab-Extension
 
 ## Single purpose
 Opens JavaScript-only links in the Qualys web interface in a new browser tab.
