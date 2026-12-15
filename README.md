@@ -13,6 +13,8 @@ Not affiliated with, endorsed by, or sponsored by Qualys, Inc.
 | Right-click > "Open in new tab (Qualys)" | Opens in a new focused tab |
 | Plain click | Unchanged, opens in the same tab |
 
+Click the toolbar icon for the version, a quick how-to, and a link to report an issue.
+
 The original tab is never touched. Real `<a href>` links are left alone, so the browser's normal behavior applies to them.
 
 ## Install from source

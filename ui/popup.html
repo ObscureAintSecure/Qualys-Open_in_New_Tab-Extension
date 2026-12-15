@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Open in New Tab for Qualys</title>
+  <style>
+    :root {
+      --fg: #1d2430;
+      --muted: #5d6675;
+      --line: #d5dae2;
+      --tint: #f4f6f9;
+      --accent: #1f5fbf;
+      font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--fg);
+    }
+    * { box-sizing: border-box; }
+    body { width: 400px; margin: 0; padding: 12px 14px; background: #fff; }
+    h1 { font-size: 17px; margin: 0; display: flex; align-items: center; gap: 8px; }
+    p { margin: 6px 0; }
+    .row { display: flex; gap: 12px; align-items: center; }
+    .spacer { flex: 1; }
+    .muted { color: var(--muted); }
+    .small { font-size: 13px; }
+    .link { border: 0; background: none; padding: 0; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+    td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    td:first-child { white-space: nowrap; font-weight: 600; }
+    .box { border: 1px solid var(--line); background: var(--tint); border-radius: 4px; padding: 6px 10px; margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <h1><img src="../icons/icon32.png" alt="" width="24" height="24">Open in New Tab for Qualys</h1>
+  </div>
+  <p class="small muted" id="version"></p>
+
+  <p>Opens Qualys links that only work in the same tab, like VMDR dashboard widgets and charts, in a new tab.</p>
+  <table>
+    <tr><td>Ctrl+click</td><td>Opens in a new tab (Cmd+click on Mac)</td></tr>
+    <tr><td>Middle-click</td><td>Opens in a new tab</td></tr>
+    <tr><td>Right-click</td><td>Pick "Open in new tab (Qualys)"</td></tr>
+  </table>
+  <p class="small muted">The new tab loads the page, then clicks the same item for you. Expect a few seconds on a heavy dashboard.</p>
+
+  <div class="box small">No data collection. Nothing is sent anywhere. Not affiliated with or endorsed by Qualys.</div>
+
+  <div class="row small">
+    <button class="link" id="report" type="button" title="Opens the GitHub issues page in a new tab">Report an issue</button>
+    <button class="link" id="source" type="button" title="Opens the GitHub repository in a new tab">Source code</button>
+    <button class="link" id="privacy" type="button" title="Opens the privacy policy in a new tab">Privacy</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
